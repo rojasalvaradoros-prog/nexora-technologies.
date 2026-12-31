@@ -165,23 +165,24 @@ document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDe
   <h2 style="color:#a855f7;">Envíanos tu consulta</h2>
   <p>Cuéntanos qué proyecto tienes en mente.</p>
 
-  <form onsubmit="event.preventDefault();alert('Formulario de demostración. Próximamente estará conectado.');"
+  <form <form action="https://formspree.io/f/xwlbzaeg" method="POST" style="max-width:450px;margin:auto;text-align:left;">
+    onsubmit="event.preventDefault();alert('Formulario de demostración. Próximamente estará conectado.');"
   style="max-width:450px;margin:auto;text-align:left;">
 
     <label>Nombre</label>
-    <input type="text" placeholder="Tu nombre" required
+    <input type="text"name="nombre" placeholder="Tu nombre" required
     style="width:100%;padding:12px;margin:10px 0;box-sizing:border-box;">
 
     <label>Correo electrónico</label>
-    <input type="email" placeholder="Tu correo" required
+    <input type="email"name="email" placeholder="Tu correo" required
     style="width:100%;padding:12px;margin:10px 0;box-sizing:border-box;">
 
     <label>Asunto</label>
-    <input type="text" placeholder="Asunto de tu consulta" required
+    <input type="text"name="asunto" placeholder="Asunto de tu consulta" required
     style="width:100%;padding:12px;margin:10px 0;box-sizing:border-box;">
 
     <label>Mensaje</label>
-    <textarea placeholder="Escribe tu mensaje" required
+    <textareaname="mensaje" placeholder="Escribe tu mensaje" required
     style="width:100%;padding:12px;margin:10px 0;box-sizing:border-box;height:110px;"></textarea>
 
     <button type="submit"
