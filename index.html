@@ -161,5 +161,35 @@ document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDe
     NEXORA Technologies | El futuro comienza con una idea.
   </p>
 </section>
+<section id="formulario" style="padding:50px 20px;background:#17102b;color:white;text-align:center;">
+  <h2 style="color:#a855f7;">Envíanos tu consulta</h2>
+  <p>Cuéntanos qué proyecto tienes en mente.</p>
+
+  <form onsubmit="event.preventDefault();alert('Formulario de demostración. Próximamente estará conectado.');"
+  style="max-width:450px;margin:auto;text-align:left;">
+
+    <label>Nombre</label>
+    <input type="text" placeholder="Tu nombre" required
+    style="width:100%;padding:12px;margin:10px 0;box-sizing:border-box;">
+
+    <label>Correo electrónico</label>
+    <input type="email" placeholder="Tu correo" required
+    style="width:100%;padding:12px;margin:10px 0;box-sizing:border-box;">
+
+    <label>Asunto</label>
+    <input type="text" placeholder="Asunto de tu consulta" required
+    style="width:100%;padding:12px;margin:10px 0;box-sizing:border-box;">
+
+    <label>Mensaje</label>
+    <textarea placeholder="Escribe tu mensaje" required
+    style="width:100%;padding:12px;margin:10px 0;box-sizing:border-box;height:110px;"></textarea>
+
+    <button type="submit"
+    style="background:#9333ea;color:white;padding:14px 25px;border:0;border-radius:25px;cursor:pointer;">
+      Enviar consulta
+    </button>
+  </form>
+  <p style="font-size:12px;color:#aaa;">Formulario de demostración. Aún no envía mensajes.</p>
+</section>
 </body>
 </html>
